@@ -1,0 +1,6 @@
+{
+  "name": "Janaseva AI",
+  "description": "Multilingual Government Scheme Discovery, Explainable Eligibility Engine, and Citizen Assistance Platform for Karnataka & India.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
